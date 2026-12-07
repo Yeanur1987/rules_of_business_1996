@@ -1,0 +1,86 @@
+# CONTENTS {.unnumbered}
+
+## CHAPTER I — GENERAL
+
+| Rule No. | Subjects | Page |
+|:--:|:---|:--:|
+| 1 | [Short Title and Commencement](chapter01.qmd#rule-1) | 1 |
+| 2 | [Definition](chapter01.qmd#rule-2) | 1-2 |
+| 3 | [Allocation of Business](chapter01.qmd#rule-3) | 2-3 |
+| 4 | [Transaction of Business](chapter01.qmd#rule-4) | 3-4 |
+| 5 | [Orders, Instruments, Agreements and Contracts](chapter01.qmd#rule-5) | 4 |
+
+## CHAPTER II — REFERENCE TO THE PRESIDENT AND THE PRIME MINISTER
+
+| Rule No. | Subjects | Page |
+|:--:|:---|:--:|
+| 6 | [Reference to the President directly](chapter02.qmd#rule-6) | 5 |
+| 7 | [Reference to the Prime Minister and the President](chapter02.qmd#rule-7) | 5 |
+| 8 | [Reference to the Prime Minister](chapter02.qmd#rule-8) | 5 |
+| 9 | [Manner of submission of cases to the President, the Prime Minister, the Prime Minister and the President](chapter02.qmd#rule-9) | 5 |
+
+## CHAPTER III — INTER-MINISTERIAL CONSULTATION
+
+| Rule No. | Subjects | Page |
+|:--:|:---|:--:|
+| 10 | [Consultation among Ministries and Divisions](chapter03.qmd#rule-10) | 6 |
+| 11 | [Consultation with Cabinet Division](chapter03.qmd#rule-11) | 6-7 |
+| ¹\[12 | [Consultation with Ministry of Public Administration](chapter03.qmd#rule-12)\] | 7 |
+| 13 | [Consultation with Finance Division](chapter03.qmd#rule-13) | 7-8 |
+| ²\[14 | [Consultation with the Law and Justice Division](chapter03.qmd#rule-14) | 8-9 |
+| 14A | [Consultation with the Legislative and Parliamentary Affairs Division](chapter03.qmd#rule-14a)\] | 9 |
+| 15 | [Consultation with Ministry of Foreign Affairs](chapter03.qmd#rule-15) | 9 |
+
+**Note :**
+
+¹Amended vide S.R.O. No. 82-Law/2012, Dated 29 March 2012
+
+²Amended vide S.R.O. No. 273-Law/2009-CD-4(1)/2009-Rules, Dated 23 December 2009
+
+## CHAPTER IV — PROCEDURE FOR THE MEETING OF THE CABINET
+
+| Rule No. | Subjects | Page |
+|:--:|:---|:--:|
+| 16 | [Cases to be brought before the Cabinet](chapter04.qmd#rule-16) | 10 |
+| 17 | [Method of disposal by the Cabinet](chapter04.qmd#rule-17) | 11 |
+| 18 | [Committees of the Cabinet](chapter04.qmd#rule-18) | 11 |
+| 19 | [Manner of submission of cases to the Cabinet](chapter04.qmd#rule-19) | 11-12 |
+| 20 | [Procedure regarding disposal of cases by circulation](chapter04.qmd#rule-20) | 12 |
+| 21 | [Procedure regarding meetings of the Cabinet](chapter04.qmd#rule-21) | 12-13 |
+| 22 | [Procedure regarding meetings of the Committees of the Cabinet](chapter04.qmd#rule-22) | 13-14 |
+| 23 | [Action on Cabinet decisions](chapter04.qmd#rule-23) | 14 |
+| 24 | [Custody of Cabinet Papers](chapter04.qmd#rule-24) | 14-15 |
+| 25 | [Periodical reports of activities of Ministries/Divisions](chapter04.qmd#rule-25) | 15 |
+| 26 | [Reports of delegations sent abroad](chapter04.qmd#rule-26) | 15 |
+| 27 | [Reports on negotiations with foreign economic, political and special missions](chapter04.qmd#rule-27) | 16 |
+
+## CHAPTER V — MISCELLANEOUS PROVISIONS
+
+| Rule No. | Subjects | Page |
+|:--:|:---|:--:|
+| 28 | [Protection and communication of official information](chapter05.qmd#rule-28) | 17 |
+| 29 | [Channels of communication with Foreign Government/Agencies](chapter05.qmd#rule-29) | 17-18 |
+| 30 | [Correspondence with Defence Headquarters](chapter05.qmd#rule-30) | 18 |
+| 31 | [Correspondence by the Defence Headquarters with Ministry/Division](chapter05.qmd#rule-31) | 18 |
+| ¹\[31A | [Pre-Publication of draft rule and regulation](chapter05.qmd#rule-31a)\] | 18 |
+| 32 | [General](chapter05.qmd#rule-32) | 18-19 |
+| 33 | [Departure from Rules](chapter05.qmd#rule-33) | 19 |
+| ²\[34 | [\*\*　\*\*　\*\*](chapter05.qmd#rule-34)\] | 19 |
+
+## SCHEDULES
+
+| Schedule                                 |                        | Page  |
+|:-----------------------------------------|:-----------------------|:-----:|
+| [Schedule I](schedules.qmd#schedule-1)   | (Published Separately) |  20   |
+| [Schedule II](schedules.qmd#schedule-2)  |                        |  21   |
+| [Schedule III](schedules.qmd#schedule-3) |                        |  22   |
+| [Schedule IV](schedules.qmd#schedule-4)  |                        | 23-27 |
+| [Schedule V](schedules.qmd#schedule-5)   |                        | 28-29 |
+| [Schedule VI](schedules.qmd#schedule-6)  |                        |  30   |
+| [Schedule VII](schedules.qmd#schedule-7) |                        |  31   |
+
+**Note :**
+
+¹Amended vide S.R.O. No. 276-Law/2008-CD-19/1/2007-Rules, Dated 30 September 2008
+
+²Omitted vide S.R.O. No. 325-Law/2011, Dated 24 October 2011

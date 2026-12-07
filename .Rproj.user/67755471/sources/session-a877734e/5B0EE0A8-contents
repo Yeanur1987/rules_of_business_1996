@@ -1,0 +1,174 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const main = document.querySelector(
+    "#quarto-document-content"
+  );
+
+  if (!main) return;
+
+  /* Extract text without copying buttons or navigation */
+
+  function extractText(element) {
+
+    const clone = element.cloneNode(true);
+
+    clone.querySelectorAll(
+      ".legal-copy-button, .anchorjs-link, nav, script, style"
+    ).forEach(el => el.remove());
+
+    const container = document.createElement("div");
+
+    container.style.position = "fixed";
+    container.style.left = "-10000px";
+    container.style.top = "0";
+    container.style.width = "1000px";
+
+    container.setAttribute("aria-hidden", "true");
+
+    container.appendChild(clone);
+    document.body.appendChild(container);
+
+    const text = container.innerText.trim();
+
+    container.remove();
+
+    return text;
+  }
+
+  /* Copy text to clipboard */
+
+  async function copyText(text) {
+
+    try {
+
+      if (!navigator.clipboard) {
+        throw new Error("Clipboard API unavailable");
+      }
+
+      await navigator.clipboard.writeText(text);
+
+    } catch (error) {
+
+      const textarea = document.createElement("textarea");
+
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.left = "-9999px";
+
+      document.body.appendChild(textarea);
+      textarea.select();
+
+      const success = document.execCommand("copy");
+
+      textarea.remove();
+
+      if (!success) {
+        throw new Error("Copy failed");
+      }
+    }
+  }
+
+  /* Create a reusable copy button */
+
+  function createButton(label, target, className) {
+
+    const button = document.createElement("button");
+
+    button.type = "button";
+    button.textContent = label;
+
+    button.className =
+      "legal-copy-button " + className;
+
+    button.addEventListener("click", async function (event) {
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      try {
+
+        await copyText(extractText(target));
+
+        button.textContent = "✓ Copied!";
+        button.classList.add("copied");
+
+      } catch (error) {
+
+        button.textContent = "Copy failed";
+
+      }
+
+      setTimeout(function () {
+
+        button.textContent = label;
+        button.classList.remove("copied");
+
+      }, 1800);
+
+    });
+
+    return button;
+  }
+
+  /* Identify individual rules and schedules */
+
+  const sections = Array.from(
+    main.querySelectorAll("section[id]")
+  ).filter(section =>
+    /^(rule-\d+[a-z]?|schedule-\d+)$/i.test(section.id)
+  );
+
+  if (sections.length === 0) return;
+
+  /* Copy entire chapter */
+
+  const chapterButton = createButton(
+    "Copy entire chapter",
+    main,
+    "copy-chapter"
+  );
+
+  main.prepend(chapterButton);
+
+  /* Copy individual rules and schedules */
+
+  sections.forEach(function (section) {
+
+    const heading = section.querySelector("h2");
+
+    if (heading) {
+
+      const label = section.id.startsWith("schedule-")
+        ? "Copy schedule"
+        : "Copy rule";
+
+      heading.appendChild(
+        createButton(label, section, "copy-rule")
+      );
+
+    }
+
+    /* Copy individual paragraphs */
+
+    section.querySelectorAll("p").forEach(function (paragraph) {
+
+      if (
+        paragraph.innerText.trim() === "" ||
+        paragraph.closest("table")
+      ) return;
+
+      paragraph.appendChild(
+        createButton(
+          "Copy",
+          paragraph,
+          "copy-paragraph"
+        )
+      );
+
+    });
+
+  });
+
+});
+</script>

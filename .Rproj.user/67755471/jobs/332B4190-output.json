@@ -1,0 +1,8 @@
+[1,"==> quarto preview contents.qmd --to html --no-watch-inputs --no-browse\n\n"]
+[1,"\u001B[1mpandoc \u001B[22m\n  to: html\n  output-file: contents.html\n  standalone: true\n  toc: true\n  number-sections: false\n  title-prefix: Rules of Business, 1996\n  section-divs: true\n  html-math-method: mathjax\n  wrap: none\n  default-image-extension: png\n  css:\n    - styles.css\n  toc-depth: 4\n  \n\u001B[1mmetadata\u001B[22m\n  crossref:\n    chapters: true\n  document-css: false\n  link-citations: true\n  date-format: long\n  lang: en\n  theme: cosmo\n  mainfont: Georgia\n  fontsize: 17px\n  linestretch: 1.7\n  toc-location: right\n  toc-title: Contents\n  anchor-sections: true\n  code-copy: true\n  hide-description: true\n  title: CONTENTS\n  \n"]
+[1,"Output created: docs/contents.html\n\n\u001B[1m\u001B[34mPreparing to preview\u001B[39m\u001B[22m\n"]
+[1,"\n"]
+[1,"\u001B[32mWatching files for changes\u001B[39m\n\u001B[32mBrowse at \u001B[39m\u001B[4m\u001B[32mhttp://localhost:6611/contents.html\u001B[39m\u001B[24m\nListening on http://127.0.0.1:6611/\n"]
+[1,"\u001B[32mGET: /contents.html\u001B[39m\n"]
+[1,"\u001B[32mGET: /chapter01.html\u001B[39m\n"]
+[1,"\u001B[32mGET: /chapter02.html\u001B[39m\n"]

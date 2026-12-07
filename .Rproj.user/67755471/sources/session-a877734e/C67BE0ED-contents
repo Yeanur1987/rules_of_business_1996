@@ -1,0 +1,47 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Rules of Business, 1996"
+  subtitle: "Revised up to September 2026"
+  author: "Cabinet Division"
+
+  search: true
+  page-navigation: true
+
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
+
+  chapters:
+    - index.qmd
+    - contents.qmd
+    - chapter01.qmd
+    - chapter02.qmd
+    - chapter03.qmd
+    - chapter04.qmd
+    - chapter05.qmd
+    - schedules.qmd
+
+lang: en
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    # include-after-body: copy-buttons.html
+
+    mainfont: "Georgia"
+    fontsize: 17px
+    linestretch: 1.7
+
+    toc: true
+    toc-depth: 4
+    toc-location: right
+    toc-title: "Contents"
+
+    number-sections: false
+    anchor-sections: true
+    code-copy: true

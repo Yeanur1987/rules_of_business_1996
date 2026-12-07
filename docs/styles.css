@@ -1,0 +1,402 @@
+/* ==================================================
+   RULES OF BUSINESS, 1996
+   Revised up to September 2026
+   ================================================== */
+
+:root {
+  --primary: #17365d;
+  --secondary: #276749;
+  --text: #252525;
+  --border: #d5dde5;
+  --light: #f5f7fa;
+  --white: #ffffff;
+}
+
+/* 1. General typography */
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--text);
+  background-color: var(--white);
+}
+
+/* 2. Chapter headings */
+
+main h1 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary);
+  border-bottom: 3px solid var(--primary);
+  padding-bottom: 12px;
+  margin-bottom: 30px;
+}
+
+/* 3. Rule headings */
+
+main h2 {
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary);
+  background-color: var(--light);
+  border-left: 5px solid var(--primary);
+  padding: 12px 15px;
+  margin-top: 35px;
+  margin-bottom: 20px;
+}
+
+/* 4. Subheadings */
+
+main h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-top: 28px;
+  margin-bottom: 15px;
+}
+
+main h4 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* 5. Paragraphs */
+
+main p {
+  margin-bottom: 1em;
+  text-align: justify;
+  overflow-wrap: break-word;
+}
+
+/* 6. Links */
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+/* 7. Tables */
+
+main table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+
+main table th {
+  background-color: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  padding: 12px;
+  border: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+main table td {
+  padding: 11px;
+  border: 1px solid var(--border);
+  vertical-align: top;
+}
+
+main table tbody tr:nth-child(even) {
+  background-color: #f5f7fa;
+}
+
+main table tbody tr:hover {
+  background-color: #edf4f8;
+}
+
+/* 8. Left navigation sidebar */
+
+#quarto-sidebar {
+  background-color: #f7f8fa;
+  border-right: 1px solid var(--border);
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-title {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.sidebar-item {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.sidebar-item-container {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.sidebar-item-text.active {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* 9. Right-hand table of contents */
+
+#TOC {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#toc-title {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+#TOC a.active {
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+/* 10. Amendment markers */
+
+sup {
+  color: var(--secondary);
+  font-weight: 600;
+  font-size: 0.75em;
+}
+
+/* 11. Horizontal lines */
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 30px 0;
+}
+
+/* 12. Block quotations */
+
+blockquote {
+  background-color: var(--light);
+  border-left: 4px solid var(--secondary);
+  padding: 15px 20px;
+  margin: 20px 0;
+}
+
+/* 13. Navigation between chapters */
+
+.page-navigation {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  margin-top: 40px;
+}
+
+.page-navigation a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* 14. Highlighted search results */
+
+mark {
+  background-color: #fff2b3;
+  color: var(--text);
+}
+
+/* 15. Direct rule links */
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* 16. Selected text */
+
+::selection {
+  background-color: #dbeafe;
+  color: #17365d;
+}
+
+/* 17. Code blocks */
+
+pre {
+  background-color: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 15px;
+}
+
+/* 18. Mobile-friendly formatting */
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  main h1 {
+    font-size: 24px;
+  }
+
+  main h2 {
+    font-size: 20px;
+    padding: 10px;
+  }
+
+  main h3 {
+    font-size: 17px;
+  }
+
+  main p {
+    text-align: left;
+  }
+
+  main table {
+    font-size: 13px;
+  }
+
+  main table th,
+  main table td {
+    padding: 8px;
+  }
+
+}
+
+/* 19. Printing */
+
+@media print {
+
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+    color: black;
+    background: white;
+  }
+
+  #quarto-sidebar,
+  #quarto-margin-sidebar,
+  #quarto-header,
+  .page-navigation {
+    display: none !important;
+  }
+
+  main h1,
+  main h2,
+  main h3 {
+    color: black;
+    background: white;
+    break-after: avoid;
+  }
+
+  main table th {
+    background: #eeeeee;
+    color: black;
+  }
+
+  tr {
+    break-inside: avoid;
+  }
+
+}
+
+/* Interactive contents table */
+
+main table td a {
+  color: #17365d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+main table td a:hover {
+  color: #276749;
+  text-decoration: underline;
+}
+
+main table td a:focus-visible {
+  outline: 2px solid #276749;
+  outline-offset: 3px;
+}
+
+/* ==================================================
+   LEGAL TEXT COPY BUTTONS
+   ================================================== */
+
+.legal-copy-button {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: #17365d;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 4px 9px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Hover effect */
+
+.legal-copy-button:hover {
+  background-color: #17365d;
+  color: #ffffff;
+}
+
+/* Successfully copied */
+
+.legal-copy-button.copied {
+  background-color: #276749;
+  border-color: #276749;
+  color: #ffffff;
+}
+
+/* Copy entire chapter */
+
+.copy-chapter {
+  display: block;
+  margin-left: auto;
+  margin-bottom: 20px;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+/* Copy individual rule or schedule */
+
+.copy-rule {
+  display: inline-block;
+  margin-left: 12px;
+  vertical-align: middle;
+  font-size: 11px;
+}
+
+/* Copy individual paragraph */
+
+.copy-paragraph {
+  margin-left: 8px;
+  padding: 2px 7px;
+  font-size: 10px;
+  opacity: 0.65;
+}
+
+.copy-paragraph:hover {
+  opacity: 1;
+}
+
+/* Keyboard accessibility */
+
+.legal-copy-button:focus-visible {
+  outline: 2px solid #276749;
+  outline-offset: 3px;
+}
+
+/* Hide copy buttons when printing */
+
+@media print {
+  .legal-copy-button {
+    display: none !important;
+  }
+}

@@ -1,0 +1,21 @@
+# Cover Page {.unnumbered}
+
+::: {style="text-align: center; padding: 70px 10px;"}
+<p style="font-size: 36px; font-weight: bold; line-height: 1.4;">
+
+RULES OF BUSINESS<br> 1996
+
+</p>
+
+<p style="font-size: 20px; margin-top: 30px;">
+
+(Revised up to September 2026)
+
+</p>
+
+<p style="font-size: 20px; font-weight: bold; margin-top: 100px;">
+
+Cabinet Division<br> Government of the People’s Republic of Bangladesh
+
+</p>
+:::
